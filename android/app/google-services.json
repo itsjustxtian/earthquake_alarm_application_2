@@ -1,0 +1,49 @@
+{
+  "project_info": {
+    "project_number": "413129651174",
+    "firebase_url": "https://earthquake-alarm-sensor-default-rtdb.asia-southeast1.firebasedatabase.app",
+    "project_id": "earthquake-alarm-sensor",
+    "storage_bucket": "earthquake-alarm-sensor.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:413129651174:android:c955d529e9df642931dc27",
+        "android_client_info": {
+          "package_name": "com.example.earthquake_alarm_application"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyCWRlBqlz6iXyukFYmbL97ZMjroZ6sJoL4"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    },
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:413129651174:android:103c5da17fee425731dc27",
+        "android_client_info": {
+          "package_name": "com.example.earthquake_alarm_application_2"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyCWRlBqlz6iXyukFYmbL97ZMjroZ6sJoL4"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
